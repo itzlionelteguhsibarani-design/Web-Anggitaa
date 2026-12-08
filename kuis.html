@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>Kuis Fisika | Fisikaku.id</title>
+</head>
+<body>
+
+<div class="layout">
+
+<nav>
+<div class="merek">Fisikaku<span>.id</span></div>
+<a href="index.html">Yuk Mengenal Apa itu Fisika❓</a>
+<a href="mulai.html">Kenali Dulu Materinya🤔</a>
+<a href="tips.html">Tips &amp; Trick😁</a>
+<a href="kuis.html" class="aktif">Kuis Fisika🎯</a>
+<a href="profil.html">Profil Pembuat🙌</a>
+</nav>
+
+<div class="konten">
+
+<header>
+<h1>Kuis Fisika</h1>
+<p>Uji pemahamanmu dan temukan fakta seru</p>
+</header>
+
+<main>
+<section class="materi">
+<h2>🎯 Kuis Fisika</h2>
+<p>Pilih satu jawaban untuk setiap soal, lalu tekan <b>Periksa Jawaban</b>.</p>
+<br>
+<form id="kuis">
+<div class="soal" data-benar="b" data-penjelasan="Gaya diukur dalam newton (N). Joule untuk energi, watt untuk daya, dan pascal untuk tekanan.">
+<p><b>1.</b> Satuan SI untuk gaya adalah ...</p>
+<label><input type="radio" name="q1" value="a"> Joule</label>
+<label><input type="radio" name="q1" value="b"> Newton</label>
+<label><input type="radio" name="q1" value="c"> Watt</label>
+<label><input type="radio" name="q1" value="d"> Pascal</label>
+<p class="hasil"></p>
+</div>
+
+<div class="soal" data-benar="c" data-penjelasan="Pada GLB berlaku s = v × t = 20 × 5 = 100 m.">
+<p><b>2.</b> Sebuah mobil bergerak lurus dengan kecepatan tetap 20 m/s selama 5 s. Jarak yang ditempuh adalah ...</p>
+<label><input type="radio" name="q2" value="a"> 4 m</label>
+<label><input type="radio" name="q2" value="b"> 25 m</label>
+<label><input type="radio" name="q2" value="c"> 100 m</label>
+<label><input type="radio" name="q2" value="d"> 400 m</label>
+<p class="hasil"></p>
+</div>
+
+<div class="soal" data-benar="a" data-penjelasan="Itu Hukum I Newton, yang juga disebut hukum kelembaman (inersia).">
+<p><b>3.</b> "Benda yang diam akan tetap diam, dan benda yang bergerak lurus beraturan akan tetap demikian, selama tidak ada gaya total yang bekerja." Ini adalah bunyi ...</p>
+<label><input type="radio" name="q3" value="a"> Hukum I Newton</label>
+<label><input type="radio" name="q3" value="b"> Hukum II Newton</label>
+<label><input type="radio" name="q3" value="c"> Hukum III Newton</label>
+<label><input type="radio" name="q3" value="d"> Hukum Archimedes</label>
+<p class="hasil"></p>
+</div>
+
+<div class="soal" data-benar="c" data-penjelasan="Ep = m × g × h = 2 × 10 × 10 = 200 J.">
+<p><b>4.</b> Benda bermassa 2 kg berada pada ketinggian 10 m. Jika g = 10 m/s², energi potensialnya adalah ...</p>
+<label><input type="radio" name="q4" value="a"> 20 J</label>
+<label><input type="radio" name="q4" value="b"> 100 J</label>
+<label><input type="radio" name="q4" value="c"> 200 J</label>
+<label><input type="radio" name="q4" value="d"> 2.000 J</label>
+<p class="hasil"></p>
+</div>
+
+<div class="soal" data-benar="b" data-penjelasan="Kuat arus diukur dengan amperemeter. Voltmeter mengukur tegangan, barometer mengukur tekanan udara, dan termometer mengukur suhu.">
+<p><b>5.</b> Alat yang dipakai untuk mengukur kuat arus listrik adalah ...</p>
+<label><input type="radio" name="q5" value="a"> Voltmeter</label>
+<label><input type="radio" name="q5" value="b"> Amperemeter</label>
+<label><input type="radio" name="q5" value="c"> Barometer</label>
+<label><input type="radio" name="q5" value="d"> Termometer</label>
+<p class="hasil"></p>
+</div>
+
+<button type="button" class="tombol-kecil" onclick="periksa()">Periksa Jawaban</button>
+<button type="button" class="tombol-kecil" onclick="ulangi()">Ulangi</button>
+<p class="skor-kotak" id="skor"></p>
+</form>
+</section>
+
+<section class="materi">
+<h2>✨ Fakta Fisika yang Seru</h2>
+<div class="kartu-container">
+<div class="kartu"><div class="ikon">☀️</div><h3>Matahari 8 menit yang lalu</h3><h4>Cahaya Matahari butuh sekitar 8 menit untuk sampai ke Bumi, jadi Matahari yang kamu lihat adalah Matahari beberapa menit lalu.</h4></div>
+<div class="kartu"><div class="ikon">⚡</div><h3>Kilat dulu, guntur kemudian</h3><h4>Kita melihat kilat lebih dulu daripada mendengar gunturnya karena cahaya merambat jauh lebih cepat daripada bunyi.</h4></div>
+<div class="kartu"><div class="ikon">🌙</div><h3>Melompat di Bulan</h3><h4>Gravitasi Bulan hanya sekitar seperenam gravitasi Bumi, sehingga astronaut bisa melompat jauh lebih tinggi di sana.</h4></div>
+</div>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Fisikaku.id</p>
+<p>Dibuat oleh Made Anggita | Kelas XI</p>
+</footer>
+
+</div>
+</div>
+<script>
+// Fungsi ini jalan saat tombol "Periksa Jawaban" ditekan
+function periksa() {
+  var semuaSoal = document.querySelectorAll('.soal');
+  var skor = 0;
+
+  for (var i = 0; i < semuaSoal.length; i++) {
+    var soal = semuaSoal[i];
+    var jawabanBenar = soal.getAttribute('data-benar');
+    var penjelasan = soal.getAttribute('data-penjelasan');
+    var dipilih = soal.querySelector('input:checked');
+    var hasil = soal.querySelector('.hasil');
+
+    if (dipilih === null) {
+      hasil.textContent = 'Belum dijawab.';
+      hasil.className = 'hasil hasil-salah';
+    } else if (dipilih.value === jawabanBenar) {
+      skor = skor + 1;
+      hasil.textContent = '✅ Benar! ' + penjelasan;
+      hasil.className = 'hasil hasil-benar';
+    } else {
+      hasil.textContent = '❌ Kurang tepat. ' + penjelasan;
+      hasil.className = 'hasil hasil-salah';
+    }
+  }
+
+  document.getElementById('skor').textContent =
+    'Skor kamu: ' + skor + ' dari ' + semuaSoal.length;
+}
+
+// Fungsi ini jalan saat tombol "Ulangi" ditekan
+function ulangi() {
+  document.getElementById('kuis').reset();
+  var semuaHasil = document.querySelectorAll('.hasil');
+  for (var i = 0; i < semuaHasil.length; i++) {
+    semuaHasil[i].textContent = '';
+  }
+  document.getElementById('skor').textContent = '';
+}
+</script>
+</body>
+</html>
